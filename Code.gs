@@ -1,4 +1,4 @@
-const KEY = 'CHANGE-ME';
+const KEY = 'jaslarqalasi';
 const COLS = ['id','updated','name','phone','age','area','config','rooms','budget','floor','job','comment','assistant','date','interest'];
 function doPost(e) {
   const lock = LockService.getScriptLock();
