@@ -59,7 +59,7 @@ class MainActivity : ComponentActivity() {
   BackHandler(page != "home") { page = "home" }
 
   LazyColumn(Modifier.fillMaxSize().safeDrawingPadding().padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-   item { Text("Yoshlar Shahri", style = MaterialTheme.typography.headlineLarge, fontFamily = FontFamily.Serif, color = Color(0xFF8A6A2F)) }
+      item { Image(painterResource(R.drawable.logo), "Yoshlar Shahri", Modifier.fillMaxWidth().height(120.dp)) }, style = MaterialTheme.typography.headlineLarge, fontFamily = FontFamily.Serif, color = Color(0xFF8A6A2F)) }
    if (page != "home") item { TextButton({ page = "home" }) { Text(t("Назад","Orqaga")) } }
    when (page) {
     "home" -> {
